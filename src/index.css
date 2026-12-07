@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Cormorant Garamond", ui-serif, Georgia, serif;
+}
+
+.dashboard-background {
+  background-color: #09318d;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
+    linear-gradient(180deg, #09318d 0%, #1854c7 60%, #eef3ff 100%);
+  background-size: 12px 12px, 100% 100%;
+}

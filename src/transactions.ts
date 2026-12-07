@@ -1,0 +1,68 @@
+import type { Transaction } from "./types";
+
+export const transactions: Transaction[] = [
+  {
+    id: 1,
+    title: "Зарплата",
+    amount: 120000,
+    type: "income",
+    category: "Зарплата",
+    date: "2026-12-05",
+  },
+  {
+    id: 2,
+    title: "Продукты",
+    amount: 20000,
+    type: "expense",
+    category: "Еда",
+    date: "2026-12-03",
+  },
+  {
+    id: 3,
+    title: "Транспорт",
+    amount: 15000,
+    type: "expense",
+    category: "Транспорт",
+    date: "2026-11-27",
+  },
+  {
+    id: 4,
+    title: "Аренда квартиры",
+    amount: 45000,
+    type: "expense",
+    category: "Жильё",
+    date: "2026-11-12",
+  },
+  {
+    id: 5,
+    title: "Фриланс-проект",
+    amount: 35000,
+    type: "income",
+    category: "Подработка",
+    date: "2026-11-08",
+  },
+  {
+    id: 6,
+    title: "Кинотеатр",
+    amount: 2400,
+    type: "expense",
+    category: "Развлечения",
+    date: "2026-10-25",
+  },
+  {
+    id: 7,
+    title: "Аптека",
+    amount: 3800,
+    type: "expense",
+    category: "Здоровье",
+    date: "2026-10-14",
+  },
+  {
+    id: 8,
+    title: "Зарплата",
+    amount: 118000,
+    type: "income",
+    category: "Зарплата",
+    date: "2026-10-05",
+  },
+];
